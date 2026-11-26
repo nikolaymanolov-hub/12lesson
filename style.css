@@ -1,9 +1,20 @@
 *{
-    background-color:cadetblue;
+    background-color: rgba(56, 204, 204, 0.37);
     font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;     /**/
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background-color:rgb(54, 161, 165);
+    padding: 25px;
+    text-align: center;
 }
 h1{
     color: purple;
+    background-color: rgba(0, 255, 255, 0);
 }
 p{
     color:brown
@@ -17,7 +28,11 @@ h2{
     color: blue;    
 }
 nav{
-    background-color: blue;    
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    background-color: rgba(50, 252, 0, 0.534);
+
 }
 .hobby:hover{
     color:white;
